@@ -1,0 +1,9 @@
+Nimmy Radhakrishnan is a Master's student in IoT and Smart Systems at Westsächsische Hochschule Zwickau, in Germany.
+
+Nimmy previously worked as a Working Student at Aconnic System Germany GmbH from October 2024 to September 2025, focused on Python automation, CI/CD dashboards, and REST API integration.
+
+Nimmy built a machine learning project called Titanic Survival Prediction, using a Decision Tree Classifier that achieved about 80% accuracy on the test set. The project used Python, Pandas, and Scikit-learn, and is published on GitHub.
+
+Nimmy also built an LLM API Summarizer project, which uses Groq's API to summarize text files and analyze text into structured JSON output. This project demonstrates practical experience with LLM APIs and prompt engineering.
+
+Nimmy is currently learning about Retrieval-Augmented Generation, or RAG, as part of a self-directed AI learning roadmap, with the goal of applying for working student and internship roles in software development and AI in Germany.
