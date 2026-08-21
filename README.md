@@ -30,3 +30,9 @@ Python, LangChain, ChromaDB, Hugging Face Sentence Transformers, Groq API
 
 The system correctly responds "I don't know" when a question isn't covered by the knowledge base, avoiding hallucinated answers.
 
+Agent Created 
+
+1. Receives a question
+2. Decides which capability it needs (search its knowledge, or do math)
+3. Acts by calling the right tool
+4. Responds with a grounded, accurate answer
