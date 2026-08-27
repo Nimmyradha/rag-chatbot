@@ -36,3 +36,9 @@ Agent Created
 2. Decides which capability it needs (search its knowledge, or do math)
 3. Acts by calling the right tool
 4. Responds with a grounded, accurate answer
+
+
+
+Automation Workflow (n8n), Technical
+Built a no-code automation workflow using n8n: triggers an HTTP request to Groq's LLM API to summarize input text, with secured API authentication
+Tools: n8n, REST APIs, LLM APIs (Groq)
