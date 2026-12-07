@@ -30,7 +30,7 @@ Python, LangChain, ChromaDB, Hugging Face Sentence Transformers, Groq API
 
 The system correctly responds "I don't know" when a question isn't covered by the knowledge base, avoiding hallucinated answers.
 
-Agent Created 
+Agent Created
 
 1. Receives a question
 2. Decides which capability it needs (search its knowledge, or do math)
@@ -42,3 +42,13 @@ Agent Created
 Automation Workflow (n8n), Technical
 Built a no-code automation workflow using n8n: triggers an HTTP request to Groq's LLM API to summarize input text, with secured API authentication
 Tools: n8n, REST APIs, LLM APIs (Groq)
+
+
+## Zapier Automation
+
+Built a two-step Zap on Zapier's free plan: a new row in a Google Sheet triggers an email reminder to follow up on a job application.
+
+
+
+!\[Zapier Zap](zapier-zap.png) (screenshot.png)
+
